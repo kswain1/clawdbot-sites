@@ -1,6 +1,18 @@
 {
-  "open": null,
-  "next_id": 13,
+  "open": {
+    "id": "V013",
+    "opened_at": "2026-12-05 10:41 CST",
+    "opened_utc": "2026-12-05T16:41:53.060599+00:00",
+    "signal": "SELL",
+    "strategy": "VELOCITY",
+    "entry": 3783.3,
+    "target": 3693.3,
+    "stop": 3803.3,
+    "rr": 4.5,
+    "probability": 90.5,
+    "result": "OPEN"
+  },
+  "next_id": 14,
   "daily": {
     "2026-05-30": {
       "wins": 0,
