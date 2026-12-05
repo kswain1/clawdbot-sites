@@ -3126,6 +3126,25 @@
     "stop": 3803.3,
     "rr": 2.8,
     "probability": 92.5,
+    "result": "LOSS",
+    "closed_at": "2026-12-05 06:54 CST",
+    "hold_min": 123,
+    "exit": 3783.3,
+    "exit_reason": "TIMEOUT",
+    "pnl_pts": 0.0,
+    "pnl_usd": 0.0
+  },
+  {
+    "id": "H166",
+    "opened_at": "2026-12-05 06:54 CST",
+    "opened_utc": "2026-12-05T12:54:41.856439+00:00",
+    "signal": "SELL",
+    "strategy": "HYBRID",
+    "entry": 3783.3,
+    "target": 3727.3,
+    "stop": 3803.3,
+    "rr": 2.8,
+    "probability": 92.5,
     "result": "OPEN"
   }
 ]
