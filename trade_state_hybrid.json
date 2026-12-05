@@ -1,6 +1,18 @@
 {
-  "open": null,
-  "next_id": 165,
+  "open": {
+    "id": "H165",
+    "opened_at": "2026-12-05 04:51 CST",
+    "opened_utc": "2026-12-05T10:51:18.243936+00:00",
+    "signal": "SELL",
+    "strategy": "HYBRID",
+    "entry": 3783.3,
+    "target": 3727.3,
+    "stop": 3803.3,
+    "rr": 2.8,
+    "probability": 92.5,
+    "result": "OPEN"
+  },
+  "next_id": 166,
   "daily": {
     "2026-05-05": {
       "wins": 0,
