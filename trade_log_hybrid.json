@@ -3209,5 +3209,18 @@
     "exit_reason": "TIMEOUT",
     "pnl_pts": 0.0,
     "pnl_usd": 0.0
+  },
+  {
+    "id": "H170",
+    "opened_at": "2026-12-05 15:39 CST",
+    "opened_utc": "2026-12-05T21:39:09.237172+00:00",
+    "signal": "SELL",
+    "strategy": "HYBRID",
+    "entry": 3783.3,
+    "target": 3727.3,
+    "stop": 3803.3,
+    "rr": 2.8,
+    "probability": 92.5,
+    "result": "OPEN"
   }
 ]
