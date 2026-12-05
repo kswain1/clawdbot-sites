@@ -1,8 +1,8 @@
 {
   "open": {
-    "id": "H166",
-    "opened_at": "2026-12-05 06:54 CST",
-    "opened_utc": "2026-12-05T12:54:41.856439+00:00",
+    "id": "H167",
+    "opened_at": "2026-12-05 08:57 CST",
+    "opened_utc": "2026-12-05T14:57:48.058477+00:00",
     "signal": "SELL",
     "strategy": "HYBRID",
     "entry": 3783.3,
@@ -12,7 +12,7 @@
     "probability": 92.5,
     "result": "OPEN"
   },
-  "next_id": 167,
+  "next_id": 168,
   "daily": {
     "2026-05-05": {
       "wins": 0,
@@ -206,7 +206,7 @@
     },
     "2026-12-05": {
       "wins": 0,
-      "losses": 1,
+      "losses": 2,
       "pnl": 0.0
     }
   }
