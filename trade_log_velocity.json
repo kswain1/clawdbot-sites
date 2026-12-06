@@ -264,5 +264,18 @@
     "exit_reason": "TIMEOUT",
     "pnl_pts": 0.0,
     "pnl_usd": 0.0
+  },
+  {
+    "id": "V015",
+    "opened_at": "2026-12-06 08:47 CST",
+    "opened_utc": "2026-12-06T14:47:47.009347+00:00",
+    "signal": "SELL",
+    "strategy": "VELOCITY",
+    "entry": 3783.3,
+    "target": 3693.3,
+    "stop": 3803.3,
+    "rr": 4.5,
+    "probability": 90.5,
+    "result": "OPEN"
   }
 ]
