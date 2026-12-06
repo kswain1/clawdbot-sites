@@ -1,17 +1,5 @@
 {
-  "open": {
-    "id": "H180",
-    "opened_at": "2026-12-06 15:35 CST",
-    "opened_utc": "2026-12-06T21:35:09.911128+00:00",
-    "signal": "SELL",
-    "strategy": "HYBRID",
-    "entry": 3783.3,
-    "target": 3727.3,
-    "stop": 3803.3,
-    "rr": 2.8,
-    "probability": 92.5,
-    "result": "OPEN"
-  },
+  "open": null,
   "next_id": 181,
   "daily": {
     "2026-05-05": {
@@ -211,8 +199,8 @@
     },
     "2026-12-06": {
       "wins": 0,
-      "losses": 7,
-      "pnl": 0.0
+      "losses": 8,
+      "pnl": -200.0
     }
   }
 }
