@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-12-08 05:17 CST",
-    "strategy": "VELOCITY",
-    "price": 3807.2,
-    "probability": 65,
-    "signal": "PREPARE",
-    "mode": "CONSOLIDATION",
-    "bias": "NEUTRAL"
-  },
-  {
     "timestamp": "2026-12-08 05:23 CST",
     "strategy": "VELOCITY",
     "price": 3810.6,
@@ -1794,6 +1785,15 @@
     "timestamp": "2026-12-09 10:54 CST",
     "strategy": "VELOCITY",
     "price": 3810.4,
+    "probability": 25.0,
+    "signal": "WAIT",
+    "mode": "TRANSITION",
+    "bias": "NEUTRAL"
+  },
+  {
+    "timestamp": "2026-12-09 11:00 CST",
+    "strategy": "VELOCITY",
+    "price": 3813.9,
     "probability": 25.0,
     "signal": "WAIT",
     "mode": "TRANSITION",
