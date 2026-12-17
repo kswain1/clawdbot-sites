@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-12-16 03:34 CST",
-    "strategy": "VELOCITY",
-    "price": 3675.8,
-    "probability": 30.0,
-    "signal": "WAIT",
-    "mode": "TREND",
-    "bias": "BEAR"
-  },
-  {
     "timestamp": "2026-12-16 03:39 CST",
     "strategy": "VELOCITY",
     "price": 3676.1,
@@ -1798,5 +1789,14 @@
     "signal": "WAIT",
     "mode": "TRANSITION",
     "bias": "BULL"
+  },
+  {
+    "timestamp": "2026-12-17 03:44 CST",
+    "strategy": "VELOCITY",
+    "price": 3700.6,
+    "probability": 25.0,
+    "signal": "WAIT",
+    "mode": "TRANSITION",
+    "bias": "NEUTRAL"
   }
 ]
