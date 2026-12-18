@@ -3430,6 +3430,12 @@
     "stop": 3668.9,
     "rr": 2.8,
     "probability": 81.2,
-    "result": "OPEN"
+    "result": "LOSS",
+    "closed_at": "2026-12-18 03:31 CST",
+    "hold_min": 12,
+    "exit": 3668.9,
+    "exit_reason": "STOP",
+    "pnl_pts": -20.0,
+    "pnl_usd": -200.0
   }
 ]
