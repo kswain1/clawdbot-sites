@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-12-18 13:35 CST",
-    "strategy": "CHALLENGE",
-    "price": 3667.4,
-    "probability": 65,
-    "signal": "PREPARE",
-    "mode": "CONSOLIDATION",
-    "bias": "NEUTRAL"
-  },
-  {
     "timestamp": "2026-12-18 13:41 CST",
     "strategy": "CHALLENGE",
     "price": 3670.6,
@@ -1792,6 +1783,15 @@
   },
   {
     "timestamp": "2026-12-19 13:51 CST",
+    "strategy": "CHALLENGE",
+    "price": 3677.9,
+    "probability": 76.7,
+    "signal": "FILTERED",
+    "mode": "CONSOLIDATION",
+    "bias": "BULL"
+  },
+  {
+    "timestamp": "2026-12-19 13:56 CST",
     "strategy": "CHALLENGE",
     "price": 3677.9,
     "probability": 76.7,
