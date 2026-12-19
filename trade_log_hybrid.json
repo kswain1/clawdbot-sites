@@ -3437,5 +3437,18 @@
     "exit_reason": "STOP",
     "pnl_pts": -20.0,
     "pnl_usd": -200.0
+  },
+  {
+    "id": "H182",
+    "opened_at": "2026-12-19 00:47 CST",
+    "opened_utc": "2026-12-19T06:47:54.298532+00:00",
+    "signal": "SELL",
+    "strategy": "HYBRID",
+    "entry": 3677.9,
+    "target": 3621.9,
+    "stop": 3697.9,
+    "rr": 2.8,
+    "probability": 76.7,
+    "result": "OPEN"
   }
 ]
