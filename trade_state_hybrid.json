@@ -1,8 +1,8 @@
 {
   "open": {
-    "id": "H198",
-    "opened_at": "2026-12-20 13:43 CST",
-    "opened_utc": "2026-12-20T19:43:52.775167+00:00",
+    "id": "H199",
+    "opened_at": "2026-12-20 15:53 CST",
+    "opened_utc": "2026-12-20T21:53:03.230525+00:00",
     "signal": "SELL",
     "strategy": "HYBRID",
     "entry": 3677.9,
@@ -12,7 +12,7 @@
     "probability": 76.7,
     "result": "OPEN"
   },
-  "next_id": 199,
+  "next_id": 200,
   "daily": {
     "2026-05-05": {
       "wins": 0,
@@ -226,7 +226,7 @@
     },
     "2026-12-20": {
       "wins": 0,
-      "losses": 6,
+      "losses": 7,
       "pnl": 0.0
     }
   }
