@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-12-20 10:11 CST",
-    "strategy": "HYBRID",
-    "price": 3677.9,
-    "probability": 76.7,
-    "signal": "SELL",
-    "mode": "CONSOLIDATION",
-    "bias": "NEUTRAL"
-  },
-  {
     "timestamp": "2026-12-20 10:22 CST",
     "strategy": "HYBRID",
     "price": 3677.9,
@@ -1794,6 +1785,15 @@
     "timestamp": "2026-12-21 14:35 CST",
     "strategy": "HYBRID",
     "price": 3630.9,
+    "probability": 25.0,
+    "signal": "WAIT",
+    "mode": "TRANSITION",
+    "bias": "NEUTRAL"
+  },
+  {
+    "timestamp": "2026-12-21 14:41 CST",
+    "strategy": "HYBRID",
+    "price": 3631.4,
     "probability": 25.0,
     "signal": "WAIT",
     "mode": "TRANSITION",
