@@ -1,7 +1,7 @@
 {
-  "active_signal": "SELL",
-  "signal_time": "17:15 CST",
-  "signal_price": 3638.1,
-  "countdown_step": 4,
-  "entry_mode": "CONSOLIDATION"
+  "active_signal": "TREND_BUY",
+  "signal_time": "08:23 CST",
+  "signal_price": 3609.2,
+  "countdown_step": 3,
+  "entry_mode": "TREND"
 }
