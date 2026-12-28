@@ -3791,6 +3791,12 @@
     "stop": 3592.0,
     "rr": 2.8,
     "probability": 75.4,
-    "result": "OPEN"
+    "result": "LOSS",
+    "closed_at": "2026-12-28 09:00 CST",
+    "hold_min": 128,
+    "exit": 3597.3,
+    "exit_reason": "TIMEOUT",
+    "pnl_pts": -14.7,
+    "pnl_usd": -147.0
   }
 ]
